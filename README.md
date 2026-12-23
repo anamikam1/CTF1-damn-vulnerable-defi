@@ -1,59 +1,29 @@
-# Damn Vulnerable DeFi
+# Damn Vulnerable DeFi – Security Research & Solutions
 
-Damn Vulnerable DeFi is _the_ smart contract security playground for developers, security researchers and educators.
+A hands-on exploration of DeFi security, featuring practical smart contract exploits, vulnerability analysis, and attack strategies developed through [Damn Vulnerable DeFi](https://www.damnvulnerabledefi.xyz/) challenges.
 
-Perhaps the most sophisticated vulnerable set of Solidity smart contracts ever witnessed, it features flashloans, price oracles, governance, NFTs, DEXs, lending pools, smart contract wallets, timelocks, vaults, meta-transactions, token distributions, upgradeability and more.
+## Repository Structure
 
-Use Damn Vulnerable DeFi to:
+The repository contains challenge solutions alongside detailed writeups documenting the vulnerabilities identified, their root causes, and the techniques used to exploit them.
 
-- Sharpen your auditing and bug-hunting skills.
-- Learn how to detect, test and fix flaws in realistic scenarios to become a security-minded developer.
-- Benchmark smart contract security tooling.
-- Create educational content on smart contract security with articles, tutorials, talks, courses, workshops, trainings, CTFs, etc. 
+### Findings & Writeups
 
-## Install
+The `findings-writeup/` directory contains individual security writeups for each completed challenge.
 
-1. Clone the repository.
-2. Checkout the latest release (for example, `git checkout v4.1.0`)
-3. Rename the `.env.sample` file to `.env` and add a valid RPC URL. This is only needed for the challenges that fork mainnet state.
-4. Either install [Foundry](https://book.getfoundry.sh/getting-started/installation), or use the [provided devcontainer](./.devcontainer/) (In VSCode, open the repository as a devcontainer with the command "Devcontainer: Open Folder in Container...")
-5. Run `forge build` to initialize the project.
+Each writeup aims to cover:
+- **Vulnerability Overview:** Description of the identified security flaw.
+- **Root Cause Analysis:** Why the vulnerability exists.
+- **Exploitation Strategy:** Step-by-step explanation of the attack.
+- **Remediation:** Potential mitigations and security recommendations.
 
-## Usage
+### Available Writeups
 
-Each challenge is made up of:
+| Challenge | Writeup |
+|---|---|
+| Unstoppable Vault | [unstoppable-vault-security-writeup.md](findings-writeup/unstoppable-vault-security-writeup.md) |
 
-- A prompt located in `src/<challenge-name>/README.md`.
-- A set of contracts located in `src/<challenge-name>/`.
-- A [Foundry test](https://book.getfoundry.sh/forge/tests) located in `test/<challenge-name>/<ChallengeName>.t.sol`.
-
-To solve a challenge:
-
-1. Read the challenge's prompt.
-2. Uncover the flaw(s) in the challenge's smart contracts.
-3. Code your solution in the corresponding test file.
-4. Try your solution with `forge test --mp test/<challenge-name>/<ChallengeName>.t.sol`.
-
-> In challenges that restrict the number of transactions, you might need to run the test with the `--isolate` flag.
-
-If the test passes, you've solved the challenge!
-
-Challenges may have more than one possible solution.
-
-### Rules
-
-- You must always use the `player` account.
-- You must not modify the challenges' initial nor final conditions.
-- You can code and deploy your own smart contracts.
-- You can use Foundry's cheatcodes to advance time when necessary.
-- You can import external libraries that aren't installed, although it shouldn't be necessary.
-
-## Troubleshooting
-
-You can ask the community for help in [the discussions section](https://github.com/theredguild/damn-vulnerable-defi/discussions).
+More challenge writeups and solutions will be added as the repository evolves.
 
 ## Disclaimer
 
-All code, practices and patterns in this repository are DAMN VULNERABLE and for educational purposes only.
-
-DO NOT USE IN PRODUCTION.
+This repository is intended for educational purposes and security research. All exploits and vulnerability analyses are demonstrated within the Damn Vulnerable DeFi challenge environment.
