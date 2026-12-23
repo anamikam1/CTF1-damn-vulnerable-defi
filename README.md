@@ -21,6 +21,7 @@ Each writeup aims to cover:
 | Challenge | Writeup |
 |---|---|
 | Unstoppable Vault | [unstoppable-vault-security-writeup.md](findings-writeup/unstoppable-vault-security-writeup.md) |
+| Naive Receiver | [naive-receiver-security-writeup.md](findings-writeup/naive-receiver-security-writeup.md) |
 
 More challenge writeups and solutions will be added as the repository evolves.
 
